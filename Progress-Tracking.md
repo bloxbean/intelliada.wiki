@@ -27,6 +27,7 @@
 ![Node Explorer UI in IDE](https://gateway.pinata.cloud/ipfs/QmQsbn3H7w7UsyAZ8mt5sSB46aoH1L1tSp6fg7uGLKQLfc)
 
 ![](https://gateway.pinata.cloud/ipfs/QmV7DbmPr7k88X68HeGft1qAWbddTSnJ72KribVq7idQVx)
+[HQ Image](https://gateway.pinata.cloud/ipfs/QmQ4Zi4qFVNf7jfjsY4EGTr5iT3W5uz1sMbgYNhFPoNMwh)
 
 
 ***
