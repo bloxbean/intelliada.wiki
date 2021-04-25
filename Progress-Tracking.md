@@ -22,6 +22,11 @@
   2. Remote Node Configuration UI - **In Progress**
 
 
+**Screenshots**
+
+![Node Explorer UI in IDE](https://gateway.pinata.cloud/ipfs/QmQsbn3H7w7UsyAZ8mt5sSB46aoH1L1tSp6fg7uGLKQLfc)
+
+
 ***
 
 ### Next:
