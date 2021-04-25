@@ -15,7 +15,7 @@
 
     (https://search.maven.org/artifact/com.bloxbean.cardano/cardano-client-lib)
 
-  4. Integration in IntelliJ IDEA - **In Progress**
+  4. Integration in IntelliJ IDEA (Account Management UI) - **In Progress**
 
 ### B. Node Configuration - In Progress
   1. Cardano CLI Provider Configuration UI (Local Node) - **Done**
