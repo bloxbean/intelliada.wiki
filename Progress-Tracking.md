@@ -22,8 +22,8 @@
 ***
 
 ### Next:
-- Simple Payment Transfer UI  - Not Started
-- Simple Payment Transfer Processing - Not Started
+- Simple ADA Transfer UI  - Not Started
+- Simple ADA Transfer Integration - Not Started
 
 
 
