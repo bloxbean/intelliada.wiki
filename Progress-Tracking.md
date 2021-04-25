@@ -11,7 +11,10 @@
   (https://github.com/bloxbean/cardano-client-lib.git)
   1. Create New Address (Base/Ent Address & Mnemonic) - **Done**
   2. Derive Base Address from Mnemonic - **Done**
-  3. CI Setup and v0.0.1 release for cardano-client-lib on Maven central - **Done**   (https://search.maven.org/artifact/com.bloxbean.cardano/cardano-client-lib)
+  3. CI Setup and v0.0.1 release for cardano-client-lib on Maven central - **Done**   
+
+    (https://search.maven.org/artifact/com.bloxbean.cardano/cardano-client-lib)
+
   4. Integration in IntelliJ IDEA - **In Progress**
 
 ### B. Node Configuration - In Progress
