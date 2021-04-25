@@ -23,7 +23,7 @@
 
 ### Next:
 - Simple ADA Transfer UI  - Not Started
-- Simple ADA Transfer Integration - Not Started
+- Simple ADA Transfer Integration (Service) - Not Started
 
 
 
