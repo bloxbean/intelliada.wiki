@@ -16,7 +16,7 @@
 ### B. Remote Node Configuration UI  - :heavy_check_mark:
   1. Configure Blockfrost Testnet / Mainnet Node :heavy_check_mark:
 
-### C. Simple Payment Transaction Signing (https://github.com/bloxbean/cardano-client-lib.git ) :heavy_check_mark:
+### C. Simple Payment Transaction Signing :heavy_check_mark: (https://github.com/bloxbean/cardano-client-lib.git)
   1. CBOR serialization for simple payment transaction  :heavy_check_mark:
   2. JNI wrapper to invoke rust code from Java for transaction signing  :heavy_check_mark:
 
