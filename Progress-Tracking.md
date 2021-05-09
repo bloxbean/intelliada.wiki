@@ -21,8 +21,8 @@
   2. JNI wrapper to invoke rust code from Java for transaction signing  :heavy_check_mark:
 
 ### Next:
-- Simple ADA Simple Payment Transaction UI  - Not Started
-- Simple ADA Simple Payment Transaction Integration with node - Not Started
+- Simple ADA Payment Transaction UI  - Not Started
+- Simple ADA Payment Transaction Integration with node - Not Started
 
 **Screenshots**
 
