@@ -24,11 +24,13 @@
 - Simple ADA Simple Payment Transaction UI  - Not Started
 - Simple ADA Simple Payment Transaction Integration with node - Not Started
 
-### Screenshots
+**Screenshots**
 
-![Account Management in IDE](https://gateway.pinata.cloud/ipfs/QmS1C4KFAZ3c81VZSmB2DFyLu5YtZW6oraYNd8EXKo9esd)
+![Account Management in IDE](https://gateway.pinata.cloud/ipfs/QmY1RM3ukKYBr5KFmkMwghKU5obEpHFtJCKoCkUeT1ZqiV)
+[Account Management - HQ Image](https://gateway.pinata.cloud/ipfs/QmS1C4KFAZ3c81VZSmB2DFyLu5YtZW6oraYNd8EXKo9esd)
 
-![Remote Node Configuration](https://gateway.pinata.cloud/ipfs/QmSJdV7jeqZCNbQaFsuRQk95ctNTSjLDSDnnn2jXNbFk8c)
+![Remote Node Configuration](https://gateway.pinata.cloud/ipfs/QmcsynhKB1wKPkyFUGWXEFveLzLnUAjeyQtR68qKiUduhD)
+[Remote Node Config - HQ Image](https://gateway.pinata.cloud/ipfs/QmSJdV7jeqZCNbQaFsuRQk95ctNTSjLDSDnnn2jXNbFk8c)
 
 ***
 
