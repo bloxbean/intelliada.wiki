@@ -18,7 +18,7 @@
 
 ### C. Simple Payment Transaction Signing (https://github.com/bloxbean/cardano-client-lib.git ) :heavy_check_mark:
   1. CBOR serialization for simple payment transaction  :heavy_check_mark:
-  2. JNI wrapper to invoke rust code for transaction signing  :heavy_check_mark:
+  2. JNI wrapper to invoke rust code from Java for transaction signing  :heavy_check_mark:
 
 ### Next:
 - Simple ADA Simple Payment Transaction UI  - Not Started
