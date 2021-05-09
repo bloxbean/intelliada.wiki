@@ -2,6 +2,20 @@
 
 **GitHub:** https://github.com/bloxbean/intelliada.git 
 
+***
+
+**Date :** **09 May 2021**
+
+A. Account Management in IntelliJ  - **Done**
+  1. Account Management UI
+  2. Create a new account
+  3. Import an existing account from mnemonic
+  4. Get balance (ADA) for the accounts
+  5. Copy Address / Mnemonic from menu
+
+B. Remote Node Configuration UI  - **Done**
+  1. Configure Blockfrost Testnet / Mainnet Node
+  
 
 ***
 
