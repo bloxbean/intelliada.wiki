@@ -6,33 +6,46 @@
 
 **Date :** **09 May 2021**
 
-A. Account Management in IntelliJ  - **Done**
-  1. Account Management UI
-  2. Create a new account
-  3. Import an existing account from mnemonic
-  4. Get balance (ADA) for the accounts
-  5. Copy Address / Mnemonic from menu
+### A. Account Management in IntelliJ  - :heavy_check_mark:
+  1. Account Management UI :heavy_check_mark:
+  2. Create a new account :heavy_check_mark:
+  3. Import an existing account from mnemonic :heavy_check_mark:
+  4. Get balance (ADA) for the accounts :heavy_check_mark:
+  5. Copy Address / Mnemonic from menu :heavy_check_mark:
 
-B. Remote Node Configuration UI  - **Done**
-  1. Configure Blockfrost Testnet / Mainnet Node
-  
+### B. Remote Node Configuration UI  - :heavy_check_mark:
+  1. Configure Blockfrost Testnet / Mainnet Node :heavy_check_mark:
+
+### C. Simple Payment Transaction Signing (https://github.com/bloxbean/cardano-client-lib.git ) :heavy_check_mark:
+  1. CBOR serialization for simple payment transaction  :heavy_check_mark:
+  2. JNI wrapper to invoke rust code for transaction signing  :heavy_check_mark:
+
+### Next:
+- Simple ADA Simple Payment Transaction UI  - Not Started
+- Simple ADA Simple Payment Transaction Integration with node - Not Started
+
+### Screenshots
+
+![Account Management in IDE](https://gateway.pinata.cloud/ipfs/QmS1C4KFAZ3c81VZSmB2DFyLu5YtZW6oraYNd8EXKo9esd)
+
+![Remote Node Configuration](https://gateway.pinata.cloud/ipfs/QmSJdV7jeqZCNbQaFsuRQk95ctNTSjLDSDnnn2jXNbFk8c)
 
 ***
 
 **Date :** **25 Apr 2021**
 
-### A. Address Generation Library in Java 
+### A. Address Generation Library in Java :heavy_check_mark:
   (https://github.com/bloxbean/cardano-client-lib.git - Uses Cardano Serialization Lib though JNI)
-  1. Create New Address (Base/Ent Address & Mnemonic) - **Done**
-  2. Derive Base Address from Mnemonic - **Done**
-  3. CI Setup and v0.0.1 release for cardano-client-lib on Maven central - **Done**   
+  1. Create New Address (Base/Ent Address & Mnemonic) - :heavy_check_mark:
+  2. Derive Base Address from Mnemonic - :heavy_check_mark:
+  3. CI Setup and v0.0.1 release for cardano-client-lib on Maven central - :heavy_check_mark: 
 
     (https://search.maven.org/artifact/com.bloxbean.cardano/cardano-client-lib)
 
   4. Integration in IntelliJ IDEA (Account Management UI) - **In Progress**
 
 ### B. Node Configuration - In Progress
-  1. Cardano CLI Provider Configuration UI (Local Node) - **Done**
+  1. Cardano CLI Provider Configuration UI (Local Node) - :heavy_check_mark:
   2. Remote Node Configuration UI - **In Progress**
 
 
