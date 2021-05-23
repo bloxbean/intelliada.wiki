@@ -4,6 +4,33 @@
 
 ***
 
+**Date :** **23 May 2021**
+
+### A. Cardano Client Java Library (v0.0.3)  - :heavy_check_mark: (https://github.com/bloxbean/cardano-client-lib.git)
+
+  1. Integration with Blockfrost Node :heavy_check_mark:
+
+         - Transaction Submission
+         - Account details
+         - Utxos ...
+
+  2. Payment transaction (ADA/Native Token) integration with Blockfrost :heavy_check_mark:
+  3. Token Mint transaction signing and submission  :heavy_check_mark:
+
+         - APIs for ScriptHash and Policy ID generation
+
+  4. Metadata support  :heavy_check_mark:
+
+         - APIs to create Metadata according to CDDL spec
+         - Helper to convert JSON (No schema) to metadata format.
+
+### B. IDE Plugin changes 
+
+  1. Simple ADA Payment Transaction UI  - **In progress**
+  2. Token minting UI - **Not Started**
+
+***
+
 **Date :** **09 May 2021**
 
 ### A. Account Management in IntelliJ  - :heavy_check_mark:
