@@ -2,6 +2,8 @@
 
 **GitHub:** https://github.com/bloxbean/intelliada.git 
 
+**Expected release date of IntelliJ Plugin (1st release):** 27th Jun 2021
+
 ***
 
 **Date :** **06 Jun 2021**
