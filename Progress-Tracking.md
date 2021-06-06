@@ -4,6 +4,38 @@
 
 ***
 
+**Date :** **06 Jun 2021**
+
+### A. Cardano Client Java Library  - (https://github.com/bloxbean/cardano-client-lib.git)
+
+  1. v0.1.0 release :heavy_check_mark:
+  2. Blog posts  :heavy_check_mark:
+  3. Bug fix release (v0.1.1) :heavy_check_mark:
+  4. Enhancements (v0.1.2) - **In Progress**
+      - Utxo selection strategy interface
+      - Fingerprint calculation     
+      - Bug fixes
+
+### B. IntelliJ IDEA Plugin
+  1. Integration with latest Cardano-client-lib  :heavy_check_mark:
+  2. ADA Payment support (UI + service)  :heavy_check_mark:
+  3. Native token transfer (UI + service) :heavy_check_mark:
+  4. Utxo explorer / selector  - **In Progress**
+  5. Token Minting Support - **Not started**
+  6. Policy Script Management - **Not started**
+
+***Screenshots***
+
+Payment Transaction (Ada/Native Token)
+
+![Payment Transaction](https://gateway.pinata.cloud/ipfs/QmcMvsF3ukYX1YxRcN6Kr5hDad9tsYifnV1RfDSxi5CkYs)
+
+Utxo Selector
+
+![Utxo Selector](https://gateway.pinata.cloud/ipfs/QmbKXZz4s8e9JQufm4rive92tUeuoFCPnZErNHExPwCdrh) 
+
+***
+
 **Date :** **23 May 2021**
 
 ### A. Cardano Client Java Library (v0.0.3)  - :heavy_check_mark: (https://github.com/bloxbean/cardano-client-lib.git)
