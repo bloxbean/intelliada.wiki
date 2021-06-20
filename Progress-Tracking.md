@@ -2,7 +2,22 @@
 
 **GitHub:** https://github.com/bloxbean/intelliada.git 
 
-**Expected release date of IntelliJ Plugin (1st release):** 27th Jun 2021
+**Expected release date of IntelliJ Plugin (1st Beta release):** 27th Jun 2021
+
+***
+
+**Date :** **20 Jun 2021**
+
+### A. IntelliJ IDEA Plugin
+  1. Toke Minting UI and service  :heavy_check_mark:
+  2. Utxo explorer / selector  - :heavy_check_mark:
+  3. Policy Script Management - :heavy_check_mark:
+  4. Metadata Editor - :heavy_check_mark:
+  5. Metadata Integration in Payment & Token Minting UI - :heavy_check_mark:
+
+Next:
+  1. Account details UI (Recent Transactions)  -  **In Progress**
+  2. Bug fixes and preparation for Beta release - **Not Started**
 
 ***
 
