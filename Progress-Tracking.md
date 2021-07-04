@@ -6,6 +6,11 @@
 
 ***
 
+**Date :** **4 July 2021**
+- The first release is now available on IntelliJ Marketplace (https://plugins.jetbrains.com/plugin/17109-intelliada-cardano-integration) :heavy_check_mark:
+- https://intelliada.bloxbean.com
+- All features planned in MVP :heavy_check_mark:
+
 **Date :** **20 Jun 2021**
 
 ### A. IntelliJ IDEA Plugin
